@@ -1,0 +1,283 @@
+@import url(https//fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100..800&display=swap);
+
+*{
+    font-family:"Anek Devanagari ",sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+  height: 80px;
+  width: 1260px;
+  position: sticky;
+  top: 0;
+  z-index: 9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #2e2d2ddc;
+  box-shadow: 5px 5px 10px #2e2d2ddc;
+}
+
+header img{
+    width: 150px;
+    height: 50px;
+    margin-left: 100px;
+}
+
+nav a{
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+}
+
+nav a:hover{
+    padding: 5px 0px;
+    color: black;
+}
+
+.botao{
+    background-color: red;
+    padding: 5px 15px 1px;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.botao:hover{
+    background-color: black;
+    padding: 5px 15px 1px;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+main{
+    position: relative;
+    z-index: -1;
+}
+
+main img{
+    width: 100%;
+    height: 450px;
+    margin: 0;
+    padding: 0;
+    opacity: 0.7;
+}
+
+span{
+    color: red;
+    font-weight: bolder;
+}
+
+.destaqueTexto{
+    width: 250px;
+    height: 160px;
+    background-color: white;
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    border-radius: 10px;
+    font-size: 100%;
+}
+
+.destaqueTexto h1{
+    margin: 1px 15px;
+}
+
+.destaqueTexto input{
+    background-color: red;
+    padding: 5px 15px 1px;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    width: 100px;
+    height: 30px;
+    margin: 5px 75px;
+    border: 0;
+    cursor: pointer;
+}
+
+.destaqueTexto input:hover{
+    background-color:black;
+    color: white;
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items:center ;
+    height: 100%;
+    margin: 40px;
+}
+section img{
+    width: 400px;
+    height: 250px;
+    border-radius: 5%;
+}
+
+section a{ 
+    height: 250px;
+    box-shadow: 0 0 20px 5px rgba(0,0,0.5);
+    border-radius: 5%;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.5;
+}
+
+section a ::after{
+    content: '';
+    width: 100%;
+    height: 100%;
+    top:-300px;
+    left: 0;
+    background: linear-gradient(-45deg, red,#c38c8c,#dcdbd8);
+    position: absolute;
+    transition: 0.5;
+}
+
+section a:hover ::after{
+    top:0
+}
+
+section a:hover{
+    transform: translate(-10px);
+}
+
+section a:hover{
+    transform: translate(-10px);
+}
+section p{
+    margin: 20px 0 15px 0;
+}
+
+.fixed{
+    position: fixed;
+    width: 70px;
+    height: 70px;
+    font-weight: bolder;
+    background-color: lightgreen;
+    bottom: 110px;
+    right: 30px;
+    border-radius: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fixed img{
+    height: 50px;
+    width: 50px;
+    margin-top: 5px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    width: 1260px;
+    border-top: 1px dashed red;
+    background-color: #2e2d2ddc;
+}
+
+footer img{
+    width: 150px;
+    height: 50px;
+    
+
+}
+
+.footerTexto{
+    text-align: left;
+    margin-right: 150px;
+    color: white;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+        padding: 10px;
+        text-align: center;
+    }
+
+    header img {
+        margin: 10px auto;
+    }
+
+   nav {
+        display: flex;
+        flex-direction: column;  
+        align-items: center;
+        width: 100%;
+    }
+
+    nav a {
+        display: block;          
+        margin: 10px 0;
+        font-size: 18px;
+        text-align: center;
+    }
+
+    
+    main img {
+        height: auto;
+    }
+
+    .destaqueTexto {
+        position: static;
+        width: 90%;
+        height: auto;
+        margin: 20px auto;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .destaqueTexto h1 {
+        font-size: 1.2rem;
+    }
+
+    .destaqueTexto input {
+        margin: 10px auto;
+        display: block;
+    }
+
+    
+    section {
+        margin: 20px 10px;
+    }
+
+    section img {
+        width: 90%;
+        height: auto;
+    }
+
+    section a {
+        display: block;
+        margin: 10px auto;
+        width: 90%;
+        height: auto;
+    }
+
+    .fixed img {
+        width: 40px;
+        height: 40px;
+    }
+
+    footer img {
+        margin-bottom: 10px;
+    }
+
+    .footerTexto {
+        margin: 0;
+        font-size: 0.9rem;
+    }
+}
